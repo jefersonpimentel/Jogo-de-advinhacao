@@ -1,7 +1,7 @@
 # 🎯 Jogo de Adivinhação
 
 ## 🔗 Demo
-https://jefersonpimentel.github.io/Jogo-de-advinhacao/
+https://jefersonpimentel.github.io/jogo-da-advinhacao/
 
 ## 📌 Descrição
 Jogo onde o usuário tenta adivinhar um número aleatório.
